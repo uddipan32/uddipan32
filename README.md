@@ -117,26 +117,59 @@ An office management platform for CA and accounting firms, with a dashboard to t
 <img src="https://github.com/uddipan32/uddipan32/blob/master/images/project3_video.gif" width="100%" />
 
 ### Games
+<table>
+<tr>
+<td align="center" width="50%">
+
 **Mouse game - Catch the fruits**
+
 <img src="https://github.com/uddipan32/uddipan32/blob/master/games/mouse-catch-the-fruits.gif" width="100%" />
+</td>
+<td align="center" width="50%">
 
 **Keyboarding game - Flappy Bird**
+
 <img src="https://github.com/uddipan32/uddipan32/blob/master/games/keyboarding-flappy-bird.gif" width="100%" />
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
 
 **Keyboarding game - Dino Attack**
+
 <img src="https://github.com/uddipan32/uddipan32/blob/master/games/keyboarding-dino-attack.gif" width="100%" />
+</td>
+<td align="center" width="50%">
 
 **Keyboarding game - Jump on the clouds**
+
 <img src="https://github.com/uddipan32/uddipan32/blob/master/games/keyboarding-jump-on-the-clouds.gif" width="100%" />
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
 
 **Keyboard game - Typing attack**
+
 <img src="https://github.com/uddipan32/uddipan32/blob/master/games/keyboarding-typing-attack.gif" width="100%" />
+</td>
+<td align="center" width="50%">
 
 **Mouse game - Letter tracing**
+
 <img src="https://github.com/uddipan32/uddipan32/blob/master/games/letter-tracing.gif" width="100%" />
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
 
 **Mouse game - Pop the balloons**
+
 <img src="https://github.com/uddipan32/uddipan32/blob/master/games/mouse-pop-the-balloons.gif" width="100%" />
+</td>
+<td width="50%"></td>
+</tr>
+</table>
 
 
 </details>

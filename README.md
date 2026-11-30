@@ -97,24 +97,39 @@ An office management platform for CA and accounting firms, with a dashboard to t
 <summary><b>Screenshots</b></summary>
 <br/>
 
+<table>
+<tr>
+<td align="center" width="50%">
+
 **Admin panel:** a dashboard with real-time statistics for 1 million active users.
 
 <img src="https://github.com/uddipan32/uddipan32/blob/master/images/project1_admin.png" width="100%" />
 <img src="https://github.com/uddipan32/uddipan32/blob/master/images/project1_admin2.png" width="100%" />
+</td>
+<td align="center" width="50%">
 
 **Teacher app:** an easy-to-use app for teachers to manage their students and classes.
 
-<img src="https://github.com/uddipan32/uddipan32/blob/master/images/project1_teacher_app1.gif" width="33%" />
-<img src="https://github.com/uddipan32/uddipan32/blob/master/images/project1_teacher_app2.gif" width="33%" />
+<img src="https://github.com/uddipan32/uddipan32/blob/master/images/project1_teacher_app1.gif" width="49%" />
+<img src="https://github.com/uddipan32/uddipan32/blob/master/images/project1_teacher_app2.gif" width="49%" />
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
 
 **Learning platform:** course management and analytics for admins, and a student app with progress tracking and collaboration.
 
 <img src="https://github.com/uddipan32/uddipan32/blob/master/images/project2_admin_screen_record.gif" width="100%" />
-<img src="https://github.com/uddipan32/uddipan32/blob/master/images/project2_app_screen_record.gif" width="33%" />
+<img src="https://github.com/uddipan32/uddipan32/blob/master/images/project2_app_screen_record.gif" width="100%" />
+</td>
+<td align="center" width="50%">
 
 **Virtual reality (Meta Quest):** an interactive 3D experience built for Meta Quest.
 
 <img src="https://github.com/uddipan32/uddipan32/blob/master/images/project3_video.gif" width="100%" />
+</td>
+</tr>
+</table>
 
 ### Games
 <table>
